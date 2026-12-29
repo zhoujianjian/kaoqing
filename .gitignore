@@ -1,0 +1,18 @@
+# 客户数据与备份（不要上传）
+data/
+客户需求/
+
+# 部署配置含服务器 IP 与登录口令，单独保管
+deploy/kaoqing.service
+deploy/nginx_kaoqing.conf
+
+# 本地/工具产物
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+*.log
+.workbuddy/
+.DS_Store
+Thumbs.db

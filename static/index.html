@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工地考勤 · 借支 · 工资管理</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div id="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="brand-mark">勤</div>
+      <div>
+        <div class="brand-t">工地考勤工资</div>
+        <div class="brand-s">本地版 · 数据只存在这台电脑</div>
+      </div>
+    </div>
+
+    <nav id="nav">
+      <div class="nav-group">录入</div>
+      <a class="nav-item" data-view="attendance"><span class="ico">▦</span>考勤录入</a>
+      <a class="nav-item" data-view="funds"><span class="ico">¥</span>借支 / 垫款</a>
+      <a class="nav-item" data-view="area"><span class="ico">▣</span>按面积结算</a>
+
+      <div class="nav-group">查询统计</div>
+      <a class="nav-item" data-view="r-month"><span class="ico">📅</span>按月出勤</a>
+      <a class="nav-item" data-view="r-project"><span class="ico">🏗</span>按项目出勤</a>
+      <a class="nav-item" data-view="r-person"><span class="ico">👤</span>按个人结算</a>
+      <a class="nav-item" data-view="r-cost"><span class="ico">📊</span>项目劳务成本</a>
+      <a class="nav-item" data-view="r-monthly-pay"><span class="ico">💵</span>月度工资表</a>
+      <a class="nav-item" data-view="r-payroll"><span class="ico">🧾</span>年度应发工资</a>
+
+      <div class="nav-group">基础资料</div>
+      <a class="nav-item" data-view="workers"><span class="ico">👷</span>员工与单价</a>
+      <a class="nav-item" data-view="projects"><span class="ico">📍</span>项目</a>
+      <a class="nav-item" data-view="backup"><span class="ico">💾</span>备份与恢复</a>
+    </nav>
+
+    <div class="side-foot">
+      <div class="year-box">
+        <label>当前年度</label>
+        <select id="globalYear"></select>
+      </div>
+      <button class="btn ghost sm" id="btnCheck">查重检查</button>
+      <button class="btn ghost sm" id="btnTour">新手引导</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="viewTitle">考勤录入</h1>
+      <div class="topbar-right">
+        <div id="alertChip" class="chip chip-warn hidden"></div>
+        <span class="muted" id="todayLabel"></span>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card" id="modalCard"></div></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="/reports.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
